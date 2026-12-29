@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صحتي | SEHATY</string>
+    <string name="app_name_short">صحتي</string>
+    <string name="app_tagline">متابعة السكر والضغط بأمان وخصوصية</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_glucose">السكر</string>
+    <string name="nav_bp">الضغط</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+</resources>

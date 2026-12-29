@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SEHATY</string>
+    <string name="app_name_short">SEHATY</string>
+    <string name="app_tagline">Private offline glucose and blood pressure log</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_glucose">Glucose</string>
+    <string name="nav_bp">Pressure</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+</resources>
